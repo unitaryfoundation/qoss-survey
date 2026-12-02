@@ -392,7 +392,7 @@ hidden,3,1,3.0
 PLATFORM SDKS,3,3,3.0
 amazon-braket/amazon-braket-sdk-python,121,160,258.0
 BQSKit/bqskit,83,103,173.0
-pasqal/Bloqade,25,89,107.0
+QuEra/Bloqade,25,89,107.0
 quantumlib/Cirq,174,124,250.0
 Classiq/classiq-library,198,180,303.0
 munich-quantum-toolkit/core,27,78,100.0
